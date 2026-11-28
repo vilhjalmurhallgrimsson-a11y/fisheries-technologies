@@ -53,8 +53,9 @@ export default function MarineEcosystemMonitoringPage() {
 
         <section id="observations" className="site-section site-section--soft" aria-labelledby="observations-heading">
           <div className="site-container">
-            <div className="mb-10 grid gap-5 lg:grid-cols-2 lg:items-end lg:gap-16"><div><span className="section-eyebrow">What ECO monitors</span><h2 id="observations-heading" className="mt-6 text-3xl font-semibold tracking-tight sm:text-5xl">Water conditions.<br /><span className="text-[#0d5df4]">Habitats. Environmental change.</span></h2></div><p className="max-w-xl text-lg leading-8 text-slate-600">Explore five observation areas, from ocean acidification and coral reef health to seagrass, sargassum and incidents requiring attention.</p></div>
+            <div className="mb-10 grid gap-5 lg:grid-cols-2 lg:items-end lg:gap-16"><div><span className="section-eyebrow">What ECO monitors</span><h2 id="observations-heading" className="mt-6 text-3xl font-semibold tracking-tight sm:text-5xl">Water conditions.<br /><span className="text-[#0d5df4]">Habitats. Environmental change.</span></h2></div><p className="max-w-xl text-lg leading-8 text-slate-600">Explore ocean acidification and water quality, coral reef health, seagrass habitats and sargassum monitoring, alongside invasive species, habitat damage and environmental incidents.</p></div>
             <EcoObservationExplorer />
+            <p className="mt-8 max-w-4xl text-base leading-7 text-slate-600">Every observation is linked to a monitoring site and field visit, supporting comparisons across locations and over time.</p>
           </div>
         </section>
 
