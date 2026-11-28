@@ -28,16 +28,16 @@ const capabilities: Capability[] = [
       "Capture reliable fisheries data in the field, at landing sites and aboard vessels.",
     image: "/images/platform/data-collection.png",
     icon: ClipboardList,
-    items: ["Landing Surveys", "eLogbooks", "Landing Declarations"],
+    items: ["Landing Surveys", "eLogbooks", "Landing Declarations", "Transshipment Reporting"],
   },
   {
     category: "GOVERNANCE",
     title: "Governance",
     description:
-      "Manage the people, vessels, licences and permits that form the fisheries sector.",
+      "Manage fishing vessel and fisher registration, fishing licences, permits and spatial management in one fisheries administration environment.",
     image: "/images/platform/governance.png",
     icon: ShieldCheck,
-    items: ["Vessels", "Fishers", "Licences", "Permits"],
+    items: ["Fishing Vessel Registry", "Fisher Registration", "Fishing Licences & Permits", "Spatial Management"],
   },
   {
     category: "MONITORING",
@@ -46,7 +46,7 @@ const capabilities: Capability[] = [
       "Monitor vessel activity, inspections and operational exceptions from one environment.",
     image: "/images/platform/monitoring.png",
     icon: Radar,
-    items: ["VMS", "AIS", "Inspections", "Alerts"],
+    items: ["Vessel Monitoring System (VMS)", "Automatic Identification System (AIS)", "Inspections", "Alerts"],
   },
   {
     category: "INTELLIGENCE",
@@ -64,7 +64,7 @@ const capabilities: Capability[] = [
       "Support field officers and data collectors through connected and offline workflows.",
     image: "/images/platform/mobile2.png",
     icon: Smartphone,
-    items: ["Android", "Offline", "Tablets"],
+    items: ["Android", "Offline Fisheries Data Collection", "Tablets"],
   },
   {
     category: "ASSISTED WORKFLOWS",
@@ -77,7 +77,7 @@ const capabilities: Capability[] = [
   },
   {
     category: "VALUE CHAIN",
-    title: "Traceability",
+    title: "Fisheries Catch Traceability",
     description:
       "Connect catch, landing and sales information throughout the fisheries value chain.",
     image: "/images/platform/traceability.png",

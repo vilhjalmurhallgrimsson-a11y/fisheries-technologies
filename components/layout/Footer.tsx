@@ -21,7 +21,7 @@ const capabilities = [
   { label: "Analytics & Intelligence", href: "#platform" },
 ];
 
-export default function Footer() {
+export default function Footer({ sectionBase = "" }: { sectionBase?: string }) {
   return (
     <footer className="relative overflow-hidden border-t border-slate-200/80 bg-[#07142c] text-white">
       <div
@@ -60,7 +60,7 @@ export default function Footer() {
             </p>
 
             <Link
-              href="#contact"
+              href={`${sectionBase}#contact`}
               className="mt-7 inline-flex items-center gap-2 text-sm font-extrabold text-[#73b7ff] transition hover:text-white"
             >
               Request a demo
@@ -78,7 +78,7 @@ export default function Footer() {
               {navigation.map((item) => (
                 <Link
                   key={item.label}
-                  href={item.href}
+                  href={`${sectionBase}${item.href}`}
                   className="w-fit text-sm font-semibold text-white/68 transition hover:text-white"
                 >
                   {item.label}
@@ -97,7 +97,7 @@ export default function Footer() {
               {capabilities.map((item) => (
                 <Link
                   key={item.label}
-                  href={item.href}
+                  href={`${sectionBase}${item.href}`}
                   className="w-fit text-sm font-semibold text-white/68 transition hover:text-white"
                 >
                   {item.label}

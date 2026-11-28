@@ -87,37 +87,35 @@ export default function Hero() {
             <div className="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-white/80 px-4 py-2 shadow-sm backdrop-blur">
               <Sparkles className="h-4 w-4 text-blue-600" />
               <span className="text-xs font-semibold uppercase tracking-[0.16em] text-blue-700">
-                Integrated Fisheries Management Software
+                Fisheries Management Software
               </span>
             </div>
 
             <h1 className="mt-7 max-w-3xl text-5xl font-semibold leading-[0.96] tracking-[-0.055em] text-slate-950 sm:text-6xl lg:text-[64px] xl:text-[72px]">
-              Governing Fisheries
+              Connected fisheries.
               <span className="mt-2 block text-blue-600">
-                at Every Scale
+                Better management.
               </span>
             </h1>
 
             <p className="mt-7 max-w-xl text-lg leading-8 text-slate-600">
-              Supporting fisheries authorities with integrated fisheries management software, AI-assisted fisheries data collection, monitoring, control & surveillance (MCS) and operational intelligence for sustainable fisheries governance.
+              The Fisheries Manager connects vessel registration, fishing licences, electronic logbooks, monitoring and ecosystem observations in one platform—for fisheries authorities, regional organisations and vessel operators.
             </p>
 
             <div className="mt-9 flex flex-col gap-4 sm:flex-row">
               <Link
-                href="mailto:info@fishtech.is"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#products"
                 className="inline-flex items-center justify-center gap-2 rounded-full bg-blue-600 px-6 py-3.5 text-sm font-semibold !text-white shadow-lg shadow-blue-600/20 transition hover:bg-blue-700 hover:!text-white"
               >
-                Request a demo
+                Explore our products
                 <ArrowRight className="h-4 w-4" />
               </Link>
 
               <Link
-                href="#platform"
+                href="mailto:info@fishtech.is?subject=Request%20a%20demo"
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-slate-300 bg-white/80 px-6 py-3.5 text-sm font-semibold text-slate-800 transition hover:border-slate-400 hover:bg-white"
               >
-                Explore the platform
+                Request a demo
               </Link>
             </div>
 

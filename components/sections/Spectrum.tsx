@@ -60,9 +60,9 @@ const spectrumItems = [
     title: "National Governance",
     description:
       "A shared national environment for fisheries administration, monitoring and decision support.",
-    image: "/images/spectrum/National-fisheries.png",
+    image: "/images/spectrum/national-governance-signed.png",
     imageAlt:
-      "National fisheries authority and government administration environment",
+      "Illustrative fisheries administration building and well-maintained fishing vessels connected through governance icons and a coastal map",
     icon: Building2,
     href: "#projects",
   },

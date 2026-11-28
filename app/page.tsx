@@ -2,6 +2,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 
 import Hero from "@/components/sections/Hero";
+import Products from "@/components/sections/Products";
 import TrustBanner from "@/components/sections/TrustBanner";
 import Spectrum from "@/components/sections/Spectrum";
 import Platform from "@/components/sections/Platform";
@@ -16,6 +17,7 @@ export default function Home() {
 
       <main>
         <Hero />
+        <Products />
         <TrustBanner />
         <Spectrum />
         <Platform />
